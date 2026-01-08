@@ -1,0 +1,5 @@
+{
+  "name": "TeleChat",
+  "description": "A minimal, mobile-first messaging app inspired by early Telegram, powered by Firebase Authentication and Realtime Database.",
+  "requestFramePermissions": []
+}
